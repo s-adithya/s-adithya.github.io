@@ -2,13 +2,19 @@
 title: "Talks"
 ---
 
+## Upcoming
+
+**Galois module structure of Deligne–Lusztig varieties for $\mathbf{G} = \mathrm{GL}_3$**
+
+- Poster, Western Algebraic Geometry Symposium (WAGS), University of Utah · December 5, 2026
+- AMS Contributed Papers Session on Number Theory, III, Joint Mathematics Meetings,
+  Chicago · January 2027
+
 ## Invited talks
 
 **Galois module structure of Deligne–Lusztig varieties for $\mathbf{G} = \mathrm{GL}_3$**
 
-- AMS Contributed Papers Session on Number Theory, III, Joint Mathematics Meetings,
-  Chicago · January 2027 *(scheduled)*
-- Group, Lie and Number Theory Seminar, University of Michigan · November 2026 *(scheduled)*
+- Group, Lie and Number Theory Seminar, University of Michigan · November 23, 2026
 - Graduate Student Lecture Series (UBDoG), University at Buffalo · October 2026
 - AMS Special Session on Springer Fibers, Harmonic Analysis, and Arithmetic,
   George Washington University · October 4, 2026 *(twisted and untwisted cases)* · [slides](files/dl-gl3-slides.pdf)
@@ -39,9 +45,7 @@ All at the Student Algebra Seminar, Michigan State University, unless noted.
 ## Posters
 
 - *Galois module structure of Deligne–Lusztig varieties for $\mathbf{G} = \mathrm{GL}_3$*,
-  Western Algebraic Geometry Symposium (WAGS), University of Utah · December 5, 2026 *(scheduled)*
-- *Galois module structure of Deligne–Lusztig varieties for $\mathbf{G} = \mathrm{GL}_3$*,
-  Algebraic Geometry Northeastern Series (AGNES), Brown University · November 21, 2026 *(scheduled)*
+  Algebraic Geometry Northeastern Series (AGNES), Brown University · November 21, 2026
 - *Galois module structure of Deligne–Lusztig varieties for
   $\mathbf{G} = \mathrm{GL}_3/\mathbb{F}_p$: untwisted and twisted cases*,
   The Australian Direction, University of Utah · August 11, 2026 *(invited poster)* · [poster](files/dl-gl3-poster.pdf)

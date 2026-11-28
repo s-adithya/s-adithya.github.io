@@ -2,21 +2,19 @@
 title: "Adithya Sathyanarayana"
 subtitle: "Ph.D. Candidate · Department of Mathematics · Michigan State University"
 image: images/profile.jpg
+image-alt: "Portrait of Adithya Sathyanarayana"
 about:
   template: trestles
   image-shape: round
   links:
-    - icon: envelope
-      text: Email
+    - text: '<i class="bi bi-envelope" aria-hidden="true"></i> Email'
       href: mailto:sathyan1@msu.edu
-    - icon: github
-      text: GitHub
-      href: https://github.com/s-adithya
-    - text: '<i class="ai ai-orcid"></i> ORCID'
-      href: https://orcid.org/0000-0001-7968-8466
-    - icon: file-earmark-pdf
-      text: CV
+    - text: '<i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> CV (PDF)'
       href: files/cv.pdf
+    - text: '<i class="bi bi-github" aria-hidden="true"></i> GitHub'
+      href: https://github.com/s-adithya
+    - text: '<i class="ai ai-orcid" aria-hidden="true"></i> ORCID'
+      href: https://orcid.org/0000-0001-7968-8466
 toc: false
 page-layout: full
 date-modified: today
@@ -31,15 +29,15 @@ thesis on class field theory.
 I am broadly interested in **arithmetic geometry** and **representation theory**,
 specifically finite group actions on algebraic varieties and the Galois module
 structure of their cohomology groups. Recently I have been working on Deligne–Lusztig
-varieties; see my
-[recent preprint](research/dl-gl3.qmd) on arXiv and the [research](research.qmd) page.
+varieties; see my [preprint summary](research/dl-gl3.qmd) and the
+[research](research.qmd) page.
+
+::: {.job-market}
+**I am on the academic job market for positions starting Fall 2027.**
+:::
 
 Outside mathematics, I enjoy Carnatic and Hindustani classical music, playing the
 bansuri (Indian bamboo flute), badminton, literature, and social justice advocacy.
-
-::: {.job-market}
-I am on the academic job market for positions starting Fall 2027.
-:::
 
 ## Research interests
 
@@ -55,9 +53,8 @@ Course notes and worksheets are on the [course page](teaching/mth317h-fs26.qmd).
 
 ## Upcoming
 
-- **Oct 2026** · Graduate Student Lecture Series (UBDoG), University at Buffalo
-- **Nov 2026** · Group, Lie and Number Theory Seminar, University of Michigan
-- **Nov 21, 2026** · Poster at AGNES, Brown University
+- **Dec 5, 2026** · Poster at the Western Algebraic Geometry Symposium (WAGS), University of Utah
+- **Jan 2027** · Talk at the Joint Mathematics Meetings (JMM), Chicago
 
 See all [talks](talks.qmd).
 

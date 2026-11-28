@@ -39,12 +39,11 @@ website:
       - href: cv.qmd
         text: CV
     right:
-      - text: '<i class="ai ai-orcid"></i>'
+      - text: '<i class="ai ai-orcid" aria-hidden="true"></i><span class="visually-hidden">ORCID</span>'
         href: https://orcid.org/0000-0001-7968-8466
-        aria-label: ORCID
-      - icon: github
+      - text: '<i class="bi bi-github" aria-hidden="true"></i><span class="visually-hidden">GitHub</span>'
         href: https://github.com/s-adithya
-      - icon: envelope
+      - text: '<i class="bi bi-envelope" aria-hidden="true"></i><span class="visually-hidden">Email</span>'
         href: mailto:sathyan1@msu.edu
   page-footer:
     center: "© 2026 Adithya Sathyanarayana · Built with [Quarto](https://quarto.org)"

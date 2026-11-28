@@ -3,6 +3,29 @@ title: "Curriculum Vitae"
 toc: false
 ---
 
-[Download PDF](files/cv.pdf){.btn .btn-outline-primary}
+[View full CV (PDF)](files/cv.pdf){.btn .btn-primary}
 
-<embed src="files/cv.pdf" type="application/pdf" width="100%" height="900px">
+## Education
+
+- **Ph.D. in Mathematics**, Michigan State University · expected June 2027. Advisor: Georgios Pappas.
+- **B.S.–M.S. Dual Degree in Mathematics**, IISER Tirupati · 2022. Advisor: D. S. Nagaraj.
+
+## Research
+
+I work in arithmetic geometry and representation theory, with interests in Galois module structure,
+Deligne–Lusztig varieties, Drinfeld modules, and arithmetic statistics.
+
+- **Preprint (2026):** [Galois module structure of Deligne–Lusztig varieties for GL₃](research/dl-gl3.qmd).
+- [Research projects and dissertation](research.qmd) · [Talks and posters](talks.qmd)
+
+## Teaching
+
+I have taught college algebra, multivariable calculus, matrix algebra, and survey of calculus as
+instructor of record at Michigan State University. In Fall 2026, I lead recitations for Honors
+Linear Algebra.
+
+- [Teaching experience](teaching.qmd) · [Teaching portfolio](teaching/portfolio.qmd)
+
+## Contact
+
+[sathyan1@msu.edu](mailto:sathyan1@msu.edu)
