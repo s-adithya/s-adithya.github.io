@@ -22,6 +22,8 @@ website:
             text: Experience
           - href: teaching/mth317h-fs26.qmd
             text: "MTH 317H (Fall 2026)"
+          - href: teaching/mth314-us24.qmd
+            text: "MTH 314 (Summer 2024)"
           - href: teaching/portfolio.qmd
             text: Teaching Portfolio
       - href: notes.qmd

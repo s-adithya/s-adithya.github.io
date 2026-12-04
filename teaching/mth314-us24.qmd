@@ -1,0 +1,214 @@
+---
+title: "MTH 314: Matrix Algebra with Applications"
+subtitle: "Summer 2024 · Michigan State University · Online"
+pagetitle: "MTH 314 Summer 2024"
+toc: true
+toc-depth: 3
+---
+
+I taught this course as instructor of record in Summer 2024. We studied core linear
+algebra with applications in science and engineering. Many of the systems that arise
+in those applications are too large to solve by hand, so we used Python and numerical
+methods to understand and solve them.
+
+[Watch the recorded lectures on MSU MediaSpace](https://mediaspace.msu.edu/channel/channelid/347645392){.btn .btn-primary}
+
+Read the [syllabus](#syllabus) or jump to the [study guide](#study-guide).
+
+## Syllabus
+
+This syllabus is for the Summer 2024 offering.
+
+### Learning objectives
+
+By the end of the course, students were expected to be able to:
+
+1. Solve $Ax=b$ for underdetermined, invertible, and overdetermined systems.
+2. Describe scientific problems using linear algebra concepts such as vector spaces,
+   pivots, multipliers, column spaces, row spaces, null spaces, back substitution,
+   and invertibility.
+3. Define and compute key vector and matrix properties, including rank, dot products,
+   dimension, and singular values, and identify the identity matrix.
+4. Give examples of and use elementary matrices and transformation matrices.
+5. Explain the role of eigenvalues and eigenvectors in solving problems.
+6. Explain matrix factorizations and decompositions.
+7. Explain computational complexity and compare algorithms using Big-O notation.
+8. Illustrate the differences between numerical methods for solving large systems
+   of linear equations.
+9. Write programs that solve linear algebra problems.
+10. Identify programming libraries and techniques for solving linear algebra problems.
+
+Students worked toward these goals by writing software individually and in small
+groups, and through discussions, presentations, and other exercises.
+
+### Topics
+
+- Linear systems and Gauss–Jordan elimination
+- Vectors, matrices, determinants, and inverses
+- Linear transformations from algebraic and geometric perspectives
+- Vector spaces and subspaces
+- Inner products, projections, and orthogonality
+- Eigenvectors, diagonalization, singular value decomposition, and QR factorization
+
+### Optional textbook
+
+The course used lecture notes as its main reference. For additional examples and
+review, the syllabus recommended Thomas S. Shores,
+[*Applied Linear Algebra and Matrix Analysis*, 2nd ed.](https://link.springer.com/book/10.1007/978-3-319-74748-4).
+
+### Assignments and final exam
+
+#### After-class assignments
+
+After-class assignments (ACs) were D2L quizzes based on the lecture notes.
+Students could consult their notes and discuss the material with classmates.
+The instructional team helped with the underlying concepts, and students were
+expected to work through the individual quiz questions and understand their answers.
+
+Each quiz opened after the corresponding lecture and was due at 11:59 p.m. the
+following day. Late submissions received zero credit. The two lowest AC scores
+were dropped in lieu of extensions.
+
+#### In-class assignments
+
+In-class assignments (ICs) used Jupyter notebooks for Python exercises in
+mathematics, coding, and applications. Students worked together during class and
+submitted their own notebooks on D2L. Assignments were designed for completion
+during class and were generally due at 11:59 p.m. the following day.
+
+| Score | Criteria |
+|:-----:|----------|
+| 0 | The submission was missing or nearly empty. |
+| 1 | The student was absent and submitted a complete file, or attended and left many problems unsolved. |
+| 2 | The student attended and submitted solutions to almost all problems. |
+
+The two lowest IC scores were dropped to account for absences and other special
+circumstances. These drops were the sole allowance in place of extensions and makeup work.
+
+#### Homework {#homework-policy}
+
+Four homework assignments explored course topics in more depth. They were
+submitted on D2L and graded for correctness. Students could discuss problems with
+classmates and the instructional team. Each student had to write their own
+solutions without AI tools. Homework submitted after the deadline or containing
+AI-generated solutions received zero credit.
+
+| Assignment | Due at 11:59 p.m. |
+|------------|-------------------|
+| Homework 1 | Thursday, July 11, 2024 |
+| Homework 2 | Wednesday, July 24, 2024 |
+| Homework 3 | Wednesday, August 7, 2024 |
+| Homework 4 | Tuesday, August 13, 2024 |
+
+#### Final exam
+
+The cumulative, one-hour final exam was held on Thursday, August 15, 2024, from
+12:40 to 1:40 p.m. The instructors proctored the exam, which students completed
+on D2L. The permitted materials were a computer for accessing the exam, blank
+scratch paper, and a pen or pencil. Computer use outside the approved exam
+activity resulted in a zero on the final.
+
+### Grading
+
+| Component | Weight |
+|-----------|-------:|
+| Homework | 20% |
+| After-class assignments | 20% |
+| In-class assignments | 18% |
+| Final exam | 42% |
+
+| Course average | 4.0 grade |
+|---------------:|------:|
+| $[90,100]$ | 4.0 |
+| $[85,90)$ | 3.5 |
+| $[80,85)$ | 3.0 |
+| $[75,80)$ | 2.5 |
+| $[70,75)$ | 2.0 |
+| $[65,70)$ | 1.5 |
+| $[60,65)$ | 1.0 |
+| $[0,60)$ | 0.0 |
+
+The same grading policy applied to every student, with grades determined by the
+published weights and scale.
+
+### Course logistics
+
+- **D2L** held the schedule, assignments, exams, and official announcements.
+  Students were expected to read announcements within 24 hours. The schedule
+  was tentative, with changes announced in class and through the course platforms.
+- **Piazza** was used for questions and peer discussion. Students were expected to
+  search for existing answers, treat one another courteously, and share hints
+  while keeping assignment solutions private unless an instructor invited them.
+  Instructors monitored the forum and stepped in as needed. Students with more
+  substantial questions were encouraged to meet with the instructor.
+- **Technology** requirements included a computer, reliable internet access, a
+  webcam, a microphone, speakers, and the ability to use Zoom. Students who had
+  trouble meeting these requirements were encouraged to contact the instructor.
+- **University dates** such as enrollment and withdrawal deadlines are listed in
+  the [MSU academic calendar](https://reg.msu.edu/ROInfo/Calendar/academic.aspx).
+
+### Course policies and student support
+
+Respectful participation includes listening without interrupting, using devices
+for course activities during class, and speaking to classmates with courtesy.
+The class welcomed a wide range of experiences, viewpoints, and approaches to
+mathematics. Repeated or serious disruptions could result in removal from class,
+grade-related penalties, or referral to the University Ombudsperson. Harassment
+and discriminatory behavior were subject to reporting to the appropriate MSU office.
+
+Students were encouraged to discuss ideas with classmates and were expected to
+submit work that reflected their own understanding. The
+[MSU Department of Mathematics course policies](https://apps.math.msu.edu/classes/other_policies.aspx)
+cover academic integrity, accommodations, and related policies.
+
+- [Counseling and Psychological Services](https://caps.msu.edu/)
+- [Undergraduate student resources](https://undergrad.msu.edu/resources)
+- [Resource Center for Persons with Disabilities](https://www.rcpd.msu.edu/)
+
+## Study guide {#study-guide}
+
+### During lectures
+
+- Go to lectures. They move quickly, so focus on listening to the instructor's
+  explanations. **We provide notes.** Jot down explanations or examples that the
+  instructor gives aloud and that are missing from the board.
+
+### After lectures
+
+1. Revisit the lecture slides and make your own notes. As you write, ask
+   yourself whether you understand every term, line, and step.
+2. Write down confusing steps, unfamiliar words, follow-up questions, and
+   anything you are curious about. Ask the instructor before or after class or
+   during classwork time, visit the help room, or consult a reliable online
+   resource. Write down the answers in your own words.
+3. Complete the **After-Class Assignment** while reviewing the lecture or
+   afterward. These short multiple-choice assignments are based on the lecture
+   notes. You can use your notes and collaborate, and you should understand the
+   reasoning behind each answer. Ask the instructional team for guidance on the
+   material so you can work out the answers yourself.
+4. Try some of the suggested problems to practice what you learned.
+
+### In the next lecture
+
+The **In-Class Assignment** builds on the previous lecture and After-Class
+Assignment. The Jupyter notebooks include conceptual questions, computations
+by hand and in Python, programming exercises, and occasional applications. Use
+them to strengthen your linear algebra and practice implementing the methods.
+Aim to finish most of the assignment during class. Attendance is required for
+full credit.
+
+### Homework
+
+Work through the homework problems using the lecture notes and In-Class
+Assignments as references. The homework generally asks you to apply the same
+ideas to more challenging problems.
+
+### Takeaways
+
+- Study regularly and come to class.
+- Do your own work and take the time to work through each step.
+- Use online resources to clarify ideas, and make sure you understand and can
+  explain everything you write.
+- AI language models can help explain difficult concepts, and they can make
+  mistakes. Verify their explanations and follow the [homework policy](#homework-policy)
+  when completing assignments. You are responsible for what you submit.

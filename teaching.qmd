@@ -16,7 +16,7 @@ Michigan State University
 |------|--------|
 | Spring 2025 | MTH 103A: College Algebra I |
 | Fall 2024 | MTH 234: Multivariable Calculus |
-| Summer 2024 | MTH 314: Matrix Algebra with Applications |
+| Summer 2024 | [MTH 314: Matrix Algebra with Applications](teaching/mth314-us24.qmd) |
 | Summer 2023 | MTH 124: Survey of Calculus (online) |
 
 ## Teaching assistant
