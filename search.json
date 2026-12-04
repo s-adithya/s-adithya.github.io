@@ -175,53 +175,18 @@
     "text": "Cite\n@misc{Sathyanarayana2026,\n  author        = {Sathyanarayana, Adithya},\n  title         = {Galois module structure of {D}eligne--{L}usztig varieties\n                   for $\\mathrm{GL}_3$},\n  year          = {2026},\n  eprint        = {2610.40335},\n  archivePrefix = {arXiv},\n  primaryClass  = {math.AG},\n  url           = {https://arxiv.org/abs/2610.40335}\n}"
   },
   {
-    "objectID": "music.html",
-    "href": "music.html",
-    "title": "Music",
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
     "section": "",
-    "text": "Outside mathematics, I enjoy Carnatic and Hindustani classical music, and I play the bansuri (Indian bamboo flute)."
+    "text": "Notes on mathematics and computation, organized by topic."
   },
   {
-    "objectID": "music.html#t.-m.-krishna",
-    "href": "music.html#t.-m.-krishna",
-    "title": "Music",
-    "section": "T. M. Krishna",
-    "text": "T. M. Krishna\nMy favorite artist is T. M. Krishna (Thodur Madabusi Krishna), the Carnatic vocalist. I love his music. Some performances I enjoy:\n\nRagam Nalinakanthi\nRagam Khamas\nBhaja Govindam, with Vikku Vinayakram"
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "View full CV (PDF)"
-  },
-  {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "Curriculum Vitae",
-    "section": "Education",
-    "text": "Education\n\nPh.D. in Mathematics, Michigan State University · expected June 2027. Advisor: Georgios Pappas.\nB.S.–M.S. Dual Degree in Mathematics, IISER Tirupati · 2022. Advisor: D. S. Nagaraj."
-  },
-  {
-    "objectID": "cv.html#research",
-    "href": "cv.html#research",
-    "title": "Curriculum Vitae",
-    "section": "Research",
-    "text": "Research\nI work in arithmetic geometry and representation theory, with interests in Galois module structure, Deligne–Lusztig varieties, Drinfeld modules, and arithmetic statistics.\n\nPreprint (2026): Galois module structure of Deligne–Lusztig varieties for GL₃.\nResearch projects and dissertation · Talks and posters"
-  },
-  {
-    "objectID": "cv.html#teaching",
-    "href": "cv.html#teaching",
-    "title": "Curriculum Vitae",
-    "section": "Teaching",
-    "text": "Teaching\nI have taught college algebra, multivariable calculus, matrix algebra, and survey of calculus as instructor of record at Michigan State University. In Fall 2026, I lead recitations for Honors Linear Algebra.\n\nTeaching experience · Teaching portfolio"
-  },
-  {
-    "objectID": "cv.html#contact",
-    "href": "cv.html#contact",
-    "title": "Curriculum Vitae",
-    "section": "Contact",
-    "text": "Contact\nsathyan1@msu.edu"
+    "objectID": "notes.html#collections",
+    "href": "notes.html#collections",
+    "title": "Notes",
+    "section": "Collections",
+    "text": "Collections\n\n\n\n\n\n\n\n\n\n\nLocal fields and Class field theory\n\n\nHandwritten notes on prime splitting, the Kronecker–Weber theorem, and Artin reciprocity.\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -259,11 +224,81 @@
     "text": "Education\n\n\n\nPh.D. in Mathematics, Michigan State University · expected June 2027\nAdvisor: Prof. Georgios Pappas\n\n\n\n\n\nB.S.–M.S. Dual Degree in Mathematics, IISER Tirupati, India · 2022\nAdvisor: Prof. D. S. Nagaraj · Master’s thesis: Class field theory\n\n\n\nLast updated December 4, 2026"
   },
   {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Notes",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
     "section": "",
-    "text": "Short notes on mathematics, computation, and things I’m learning. Posts coming soon.\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "View full CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\n\nPh.D. in Mathematics, Michigan State University · expected June 2027. Advisor: Georgios Pappas.\nB.S.–M.S. Dual Degree in Mathematics, IISER Tirupati · 2022. Advisor: D. S. Nagaraj."
+  },
+  {
+    "objectID": "cv.html#research",
+    "href": "cv.html#research",
+    "title": "Curriculum Vitae",
+    "section": "Research",
+    "text": "Research\nI work in arithmetic geometry and representation theory, with interests in Galois module structure, Deligne–Lusztig varieties, Drinfeld modules, and arithmetic statistics.\n\nPreprint (2026): Galois module structure of Deligne–Lusztig varieties for GL₃.\nResearch projects and dissertation · Talks and posters"
+  },
+  {
+    "objectID": "cv.html#teaching",
+    "href": "cv.html#teaching",
+    "title": "Curriculum Vitae",
+    "section": "Teaching",
+    "text": "Teaching\nI have taught college algebra, multivariable calculus, matrix algebra, and survey of calculus as instructor of record at Michigan State University. In Fall 2026, I lead recitations for Honors Linear Algebra.\n\nTeaching experience · Teaching portfolio"
+  },
+  {
+    "objectID": "cv.html#contact",
+    "href": "cv.html#contact",
+    "title": "Curriculum Vitae",
+    "section": "Contact",
+    "text": "Contact\nsathyan1@msu.edu"
+  },
+  {
+    "objectID": "music.html",
+    "href": "music.html",
+    "title": "Music",
+    "section": "",
+    "text": "Outside mathematics, I enjoy Carnatic and Hindustani classical music, and I play the bansuri (Indian bamboo flute)."
+  },
+  {
+    "objectID": "music.html#t.-m.-krishna",
+    "href": "music.html#t.-m.-krishna",
+    "title": "Music",
+    "section": "T. M. Krishna",
+    "text": "T. M. Krishna\nMy favorite artist is T. M. Krishna (Thodur Madabusi Krishna), the Carnatic vocalist. I love his music. Some performances I enjoy:\n\nRagam Nalinakanthi\nRagam Khamas\nBhaja Govindam, with Vikku Vinayakram"
+  },
+  {
+    "objectID": "notes/local-fields-and-class-field-theory/index.html",
+    "href": "notes/local-fields-and-class-field-theory/index.html",
+    "title": "Local fields and Class field theory",
+    "section": "",
+    "text": "Develops the Artin symbol from decomposition and inertia groups, then introduces Dirichlet density and the Frobenius density theorem. Applications include counting completely split primes and proving surjectivity of the Artin map.\n\n\nRead PDF\n39 pages · 15.3 MB\n\n\n\n\n\nStates the Kronecker–Weber theorem and sets up Greenberg’s ramification-theoretic proof. It introduces decomposition and inertia groups, the ramification filtration, and the action on residue fields.\n\n\nRead PDF\n4 pages · 1.2 MB\n\n\n\n\n\nWorks toward Artin reciprocity through norm subgroups and the behavior of the Artin map under base change. It develops cyclotomic constructions that lead to Artin’s lemma for cyclic extensions.\n\n\nRead PDF\n16 pages · 4.5 MB\nBack to Notes"
+  },
+  {
+    "objectID": "notes/local-fields-and-class-field-theory/index.html#density-theorems",
+    "href": "notes/local-fields-and-class-field-theory/index.html#density-theorems",
+    "title": "Local fields and Class field theory",
+    "section": "",
+    "text": "Develops the Artin symbol from decomposition and inertia groups, then introduces Dirichlet density and the Frobenius density theorem. Applications include counting completely split primes and proving surjectivity of the Artin map."
+  },
+  {
+    "objectID": "notes/local-fields-and-class-field-theory/index.html#greenbergs-kw-proof",
+    "href": "notes/local-fields-and-class-field-theory/index.html#greenbergs-kw-proof",
+    "title": "Local fields and Class field theory",
+    "section": "",
+    "text": "States the Kronecker–Weber theorem and sets up Greenberg’s ramification-theoretic proof. It introduces decomposition and inertia groups, the ramification filtration, and the action on residue fields."
+  },
+  {
+    "objectID": "notes/local-fields-and-class-field-theory/index.html#towards-artin-reciprocity",
+    "href": "notes/local-fields-and-class-field-theory/index.html#towards-artin-reciprocity",
+    "title": "Local fields and Class field theory",
+    "section": "",
+    "text": "Works toward Artin reciprocity through norm subgroups and the behavior of the Artin map under base change. It develops cyclotomic constructions that lead to Artin’s lemma for cyclic extensions."
   },
   {
     "objectID": "personal.html",

@@ -10,6 +10,56 @@
 <atom:link href="https://s-adithya.github.io/notes.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.10.19</generator>
-<lastBuildDate>Fri, 04 Dec 2026 21:14:50 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Local fields and Class field theory</title>
+  <link>https://s-adithya.github.io/notes/local-fields-and-class-field-theory/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="note-files">
+<div class="note-file">
+<section id="density-theorems" class="level2 note-file-summary">
+<h2 class="anchored" data-anchor-id="density-theorems">Density Theorems</h2>
+<p>Develops the Artin symbol from decomposition and inertia groups, then introduces Dirichlet density and the Frobenius density theorem. Applications include counting completely split primes and proving surjectivity of the Artin map.</p>
+</section>
+<div class="note-file-access">
+<p><a href="../../files/notes/local-fields-and-class-field-theory/density-theorems.pdf" class="btn btn-outline-primary" aria-label="Read Density Theorems (PDF)">Read PDF</a></p>
+<p><span class="entry-meta">39 pages · 15.3 MB</span></p>
+</div>
+</div>
+<div class="note-file">
+<section id="greenbergs-kw-proof" class="level2 note-file-summary">
+<h2 class="anchored" data-anchor-id="greenbergs-kw-proof">Greenberg’s KW Proof</h2>
+<p>States the Kronecker–Weber theorem and sets up Greenberg’s ramification-theoretic proof. It introduces decomposition and inertia groups, the ramification filtration, and the action on residue fields.</p>
+</section>
+<div class="note-file-access">
+<p><a href="../../files/notes/local-fields-and-class-field-theory/greenbergs-kw-proof.pdf" class="btn btn-outline-primary" aria-label="Read Greenberg’s KW Proof (PDF)">Read PDF</a></p>
+<p><span class="entry-meta">4 pages · 1.2 MB</span></p>
+</div>
+</div>
+<div class="note-file">
+<section id="towards-artin-reciprocity" class="level2 note-file-summary">
+<h2 class="anchored" data-anchor-id="towards-artin-reciprocity">Towards Artin Reciprocity</h2>
+<p>Works toward Artin reciprocity through norm subgroups and the behavior of the Artin map under base change. It develops cyclotomic constructions that lead to Artin’s lemma for cyclic extensions.</p>
+</section>
+<div class="note-file-access">
+<p><a href="../../files/notes/local-fields-and-class-field-theory/towards-artin-reciprocity.pdf" class="btn btn-outline-primary" aria-label="Read Towards Artin Reciprocity (PDF)">Read PDF</a></p>
+<p><span class="entry-meta">16 pages · 4.5 MB</span></p>
+</div>
+</div>
+</div>
+<p><a href="../../notes.html">Back to Notes</a></p>
+
+
+
+ ]]></description>
+  <guid>https://s-adithya.github.io/notes/local-fields-and-class-field-theory/</guid>
+  <pubDate>Fri, 04 Dec 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://s-adithya.github.io/images/notes/frobenius-density-theorem.jpg" medium="image" type="image/jpeg"/>
+</item>
 </channel>
 </rss>
