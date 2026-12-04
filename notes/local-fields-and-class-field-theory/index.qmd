@@ -1,0 +1,61 @@
+---
+title: "Local fields and Class field theory"
+description: "Handwritten notes on prime splitting, the Kronecker–Weber theorem, and Artin reciprocity."
+date: 2026-12-04
+image: ../../images/notes/frobenius-density-theorem.jpg
+image-alt: "Handwritten notes introducing the Frobenius density theorem."
+css: ../notes.css
+toc: false
+---
+
+::: {.note-files}
+::: {.note-file}
+::: {.note-file-summary}
+## Density Theorems
+
+Develops the Artin symbol from decomposition and inertia groups, then introduces
+Dirichlet density and the Frobenius density theorem. Applications include counting
+completely split primes and proving surjectivity of the Artin map.
+:::
+
+::: {.note-file-access}
+[Read PDF](../../files/notes/local-fields-and-class-field-theory/density-theorems.pdf){.btn .btn-outline-primary aria-label="Read Density Theorems (PDF)"}
+
+[39 pages · 15.3 MB]{.entry-meta}
+:::
+:::
+
+::: {.note-file}
+::: {.note-file-summary}
+## Greenberg’s KW Proof
+
+States the Kronecker–Weber theorem and sets up Greenberg’s ramification-theoretic
+proof. It introduces decomposition and inertia groups, the ramification filtration,
+and the action on residue fields.
+:::
+
+::: {.note-file-access}
+[Read PDF](../../files/notes/local-fields-and-class-field-theory/greenbergs-kw-proof.pdf){.btn .btn-outline-primary aria-label="Read Greenberg’s KW Proof (PDF)"}
+
+[4 pages · 1.2 MB]{.entry-meta}
+:::
+:::
+
+::: {.note-file}
+::: {.note-file-summary}
+## Towards Artin Reciprocity
+
+Works toward Artin reciprocity through norm subgroups and the behavior of the Artin
+map under base change. It develops cyclotomic constructions that lead to Artin’s lemma
+for cyclic extensions.
+:::
+
+::: {.note-file-access}
+[Read PDF](../../files/notes/local-fields-and-class-field-theory/towards-artin-reciprocity.pdf){.btn .btn-outline-primary aria-label="Read Towards Artin Reciprocity (PDF)"}
+
+[16 pages · 4.5 MB]{.entry-meta}
+:::
+:::
+:::
+
+[Back to Notes](../../notes.qmd)

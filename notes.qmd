@@ -1,13 +1,20 @@
 ---
 title: "Notes"
 listing:
+  id: note-collections
   contents: notes
   sort: "date desc"
   type: default
-  categories: true
+  fields: [image, title, description]
+  image-align: right
   feed: true
-page-layout: full
-title-block-banner: false
+css: notes/notes.css
+toc: false
 ---
 
-Short notes on mathematics, computation, and things I'm learning. Posts coming soon.
+Notes on mathematics and computation, organized by topic.
+
+## Collections
+
+::: {#note-collections}
+:::

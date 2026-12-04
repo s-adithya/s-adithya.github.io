@@ -1,0 +1,78 @@
+/* Notes collection index and PDF list */
+#listing-note-collections .quarto-post {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .75fr);
+  grid-template-areas: "summary cover";
+  gap: 0;
+  padding: 0;
+  border: 1px solid var(--bs-border-color);
+  border-radius: .85rem;
+  background: var(--bs-tertiary-bg);
+  overflow: hidden;
+}
+
+#listing-note-collections .body {
+  grid-area: summary;
+  align-self: center;
+  padding: clamp(1rem, 4vw, 2rem);
+}
+
+#listing-note-collections .listing-title {
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  line-height: 1.25;
+  margin-bottom: .6rem;
+}
+
+#listing-note-collections .listing-title a { color: var(--bs-link-color); }
+#listing-note-collections .listing-title a:hover { text-decoration: underline; }
+#listing-note-collections .listing-description { margin: 0; }
+#listing-note-collections .listing-description p { margin: 0; }
+#listing-note-collections .metadata { display: none; }
+#listing-note-collections .thumbnail {
+  grid-area: cover;
+  position: relative;
+  min-height: 10rem;
+  background: #fff;
+}
+#listing-note-collections .thumbnail a { position: absolute; inset: 0; }
+#listing-note-collections .thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  object-position: center 12%;
+}
+
+.note-files { display: grid; gap: .9rem; margin: 1.5rem 0; }
+.note-file {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem 1.5rem;
+  padding: clamp(1rem, 3vw, 1.4rem);
+  border: 1px solid var(--bs-border-color);
+  border-radius: .75rem;
+  background: var(--bs-tertiary-bg);
+}
+
+#quarto-document-content .note-file h2 {
+  margin: 0 0 .35rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.2rem;
+}
+
+.note-file p { margin: 0; }
+.note-file-access { text-align: center; }
+.note-file-access .entry-meta { margin: .4rem 0 0; }
+
+@media (max-width: 575.98px) {
+  #listing-note-collections .quarto-post {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "cover" "summary";
+  }
+  #listing-note-collections .thumbnail { min-height: 9rem; }
+  .note-file { grid-template-columns: minmax(0, 1fr); }
+  .note-file-access { text-align: left; }
+}
