@@ -56,6 +56,9 @@ The course used lecture notes as its main reference. For additional examples and
 review, the syllabus recommended Thomas S. Shores,
 [*Applied Linear Algebra and Matrix Analysis*, 2nd ed.](https://link.springer.com/book/10.1007/978-3-319-74748-4).
 
+See [learning math](../resources.qmd#learning-mathematics) for more linear algebra
+references and computational tools.
+
 ### Assignments and final exam
 
 #### After-class assignments
@@ -161,9 +164,8 @@ submit work that reflected their own understanding. The
 [MSU Department of Mathematics course policies](https://apps.math.msu.edu/classes/other_policies.aspx)
 cover academic integrity, accommodations, and related policies.
 
-- [Counseling and Psychological Services](https://caps.msu.edu/)
-- [Undergraduate student resources](https://undergrad.msu.edu/resources)
-- [Resource Center for Persons with Disabilities](https://www.rcpd.msu.edu/)
+See [getting help at MSU](../resources.qmd#at-msu) for tutoring, accessibility,
+counseling, and other student support.
 
 ## Study guide {#study-guide}
 

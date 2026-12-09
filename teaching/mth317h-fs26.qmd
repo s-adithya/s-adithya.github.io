@@ -33,11 +33,16 @@ recitations practice the linear algebra from lecture. Most recitations begin wit
 - Kevin Houston, *How to Think Like a Mathematician*
 - Chartrand, Polimeni and Zhang, *Mathematical Proofs: A Transition to Advanced Mathematics*
 
+See [learning math](../resources.qmd#learning-mathematics) for links to the free texts
+and other resources on proofs and linear algebra.
+
 ## Office hours
 
 - **Office hours / help room:** Wednesdays, 10am–12pm, Wells Hall D101K
 - **Zoom:** additional hours can be scheduled by appointment. Email me at
   [sathyan1@msu.edu](mailto:sathyan1@msu.edu).
+
+See [getting help at MSU](../resources.qmd#at-msu) for campus tutoring and student support.
 
 ::: {.callout-note appearance="simple"}
 Enrolled students: official course information, including the syllabus, homework,
