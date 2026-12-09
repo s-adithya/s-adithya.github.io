@@ -38,8 +38,12 @@ website:
             text: Personal
       - href: resources.qmd
         text: Resources
-      - href: cv.qmd
-        text: CV
+      - text: "CV & Service"
+        menu:
+          - href: cv.qmd
+            text: Curriculum Vitae
+          - href: awards.qmd
+            text: Awards and Service
     right:
       - text: '<i class="ai ai-orcid" aria-hidden="true"></i><span class="visually-hidden">ORCID</span>'
         href: https://orcid.org/0000-0001-7968-8466

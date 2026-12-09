@@ -1,0 +1,65 @@
+---
+title: "Awards and Service"
+description: "Fellowships, travel grants, academic service, and mentoring."
+toc: true
+toc-depth: 2
+---
+
+## Awards and fellowships
+
+::: {.entry}
+### Douglas A. Spragg Endowed Fellowship Award
+
+[Department of Mathematics, Michigan State University · 2026]{.entry-meta}
+:::
+
+::: {.entry}
+### College of Natural Science Dissertation Completion Fellowship
+
+[Michigan State University · Summer 2026]{.entry-meta}
+:::
+
+::: {.entry}
+### Certificate for Outstanding Performance in Extracurricular (Cultural) Activities
+
+[Awarded by the Director of IISER Tirupati · 2018]{.entry-meta}
+:::
+
+## Travel grants
+
+- **Travel grant for the Joint Mathematics Meetings (JMM)** · \$1,500 · Chicago, 2027.
+- **AMS Sectional Meeting Travel Grant** · October 2026. Supported travel to the
+  2026 Fall Eastern Sectional Meeting.
+- **COGS Fellowship**, Michigan State University · March 2026. Supported travel
+  to the Arizona Winter School.
+
+## Service
+
+### Michigan State University
+
+- **Treasurer and member**, Association for Women in Mathematics Student Chapter ·
+  2024–2026.
+- **Department of Mathematics representative and council member**, Council of
+  Graduate Students (COGS) · 2025–2026.
+- **Co-organizer**, Student Algebra Seminar · Fall 2024 and Spring 2025.
+- **International student liaison and member**, American Mathematical Society
+  Student Chapter · 2022–2023.
+
+### IISER Tirupati
+
+- **Sports secretary** · 2020–2021.
+- **Member**, Hostel and Dining Committee · 2018–2019.
+
+## Mentoring and teaching leadership
+
+- **Mentor**, MSU Summer Topology Program · Summer 2026. I mentored two
+  undergraduate projects, one on Euler characteristics and the Lefschetz
+  fixed-point theorem and one on the Gauss–Bonnet theorem and the classification
+  of surfaces.
+- **Lead teaching assistant**, MSU · Fall 2024 and Spring 2025. I observed classes
+  and provided feedback to 8 teaching assistants and 16 undergraduate learning assistants.
+- **Panelist**, orientation for incoming mathematics Ph.D. students at MSU · Fall 2024, Fall 2026.
+- **Tutor and supervisor**, Mathematics Learning Center, MSU · 6+ semesters.
+- **Outreach** through math circles and science and mathematics camps for schoolchildren.
+
+[Teaching portfolio](teaching/portfolio.qmd#leadership) · [Curriculum vitae](cv.qmd)

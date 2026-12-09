@@ -26,6 +26,10 @@ Linear Algebra.
 
 - [Teaching experience](teaching.qmd) · [Teaching portfolio](teaching/portfolio.qmd)
 
+## Awards and service
+
+[Awards, fellowships, travel grants, and service roles](awards.qmd)
+
 ## Contact
 
 [sathyan1@msu.edu](mailto:sathyan1@msu.edu)
