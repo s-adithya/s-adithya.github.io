@@ -86,9 +86,8 @@ the structure of the resulting Galois modules.
 
 ## Talks {#talks}
 
-- AMS Contributed Papers Session on Number Theory, III, Joint Mathematics Meetings,
-  Chicago · January 2027 *(scheduled)*
-- Poster, Western Algebraic Geometry Symposium (WAGS), University of Utah · December 5, 2026 *(scheduled)*
+- Related talk on $\mathrm{GL}_n$ at the AMS Contributed Papers Session on Number
+  Theory, III, Joint Mathematics Meetings, Chicago · January 2027 *(scheduled)*
 - Group, Lie and Number Theory Seminar, University of Michigan · November 23, 2026
 - Poster, AGNES, Brown University · November 21, 2026
 - Graduate Student Lecture Series (UBDoG), University at Buffalo · October 2026

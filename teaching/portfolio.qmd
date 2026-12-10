@@ -73,6 +73,13 @@ against course materials. I would make expectations for acknowledging AI help
 explicit and offer equivalent activities that do not need AI. Written reasoning,
 discussion, and reflection would remain at the center of how I assess understanding.
 
+One of my long-term goals is to build an optional AI tutor tailored to the
+materials, learning objectives, and policies of an individual class. I would design
+it to ask guiding questions, offer hints, and prompt students to verify its
+feedback against course materials. I would give students clear guidance on when
+to use it, how to acknowledge its help, and how to use it without sharing personal
+information.
+
 ## Teaching in different settings {#contexts}
 
 **MTH 103A: College Algebra I** (instructor, Spring 2025). About sixty students in an
@@ -115,6 +122,20 @@ At IISER Tirupati: teaching assistant for Introduction to Proofs, Monsoon 2021.
 
 - [MTH 317H recitation notes and worksheets](mth317h-fs26.qmd), including the Week 7
   packet on proofs about linear maps and its answer key.
+
+## Teaching talks {#teaching-talks}
+
+- [*How Can We Use (Gen-)AI to Aid Mathematical Learning?*](../talks.qmd#mthe879-ai-seminar)
+  · MTHE 879 student-led seminar · December 8, 2026 · joint with Ishika Ghosh.
+  We used case studies from calculus, college algebra, and statistics to discuss
+  how students can use AI to work through a problem and then check their
+  understanding independently. Participants were asked to develop study
+  strategies with and without AI.
+- [*From Research to Practice: Problem-Posing Worksheets in Honors Linear
+  Algebra*](../talks.qmd#sparks-problem-posing) · Sparks! Teaching Lightning
+  Talks · November 17, 2026. I shared how I redesigned recitation worksheets to
+  give students practice testing examples, posing their own questions, and
+  writing proofs.
 
 ## Student feedback {#student-feedback}
 

@@ -56,7 +56,6 @@ Course notes and worksheets are on the [course page](teaching/mth317h-fs26.qmd).
 
 ## Upcoming
 
-- **Dec 5, 2026** · Poster at the Western Algebraic Geometry Symposium (WAGS), University of Utah
 - **Jan 2027** · Talk at the Joint Mathematics Meetings (JMM), Chicago
 
 See all [talks](talks.qmd).
