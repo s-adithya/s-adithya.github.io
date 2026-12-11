@@ -4,6 +4,11 @@ toc: true
 toc-depth: 2
 ---
 
+[**Teaching Portfolio Document (PDF)**](../files/teaching-portfolio-document.pdf)
+includes examples from my courses, a sample multivariable calculus lesson, evidence
+of teaching effectiveness, and my teaching talks and goals. The talk slides and
+activity handout are included in the PDF.
+
 My primary goal as an instructor is to make sure every student feels safe, welcome,
 and respected, and knows they belong in the mathematics classroom. Students arrive
 with very different experiences of mathematics, and some have had far more support
