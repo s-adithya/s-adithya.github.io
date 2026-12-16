@@ -32,8 +32,11 @@ structure of their cohomology groups. Recently I have been working on Deligne–
 varieties. See my [preprint summary](research/dl-gl3.qmd) and the
 [research](research.qmd) page.
 
-I care deeply about teaching. My [teaching statement (PDF)](files/teaching-statement.pdf)
-describes how I help students learn mathematics.
+I am passionate about teaching and care deeply about helping students learn
+mathematics. I am always learning about new tools and experimenting with
+different ways to teach. You can read about my approach in my
+[teaching statement (PDF)](files/teaching-statement.pdf) and explore some of the
+[teaching materials I’ve developed](teaching/portfolio.qmd#materials).
 
 ::: {.job-market}
 **I am on the academic job market for positions starting Fall 2027.**
