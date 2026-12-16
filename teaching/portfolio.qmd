@@ -125,6 +125,10 @@ At IISER Tirupati: teaching assistant for Introduction to Proofs, Monsoon 2021.
 
 ## Sample teaching materials {#materials}
 
+- [Indeterminate Forms and L’Hôpital’s Rule (PDF)](../files/lhopital-introduction.pdf).
+  How fast is a point on a vibrating guitar string moving? This introductory
+  calculus worksheet uses that question to introduce indeterminate forms.
+  Students then explore when L’Hôpital’s Rule applies.
 - [MTH 317H recitation notes and worksheets](mth317h-fs26.qmd), including the Week 7
   packet on proofs about linear maps and its answer key.
 
