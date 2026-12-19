@@ -139,12 +139,16 @@ At IISER Tirupati: teaching assistant for Introduction to Proofs, Monsoon 2021.
   We used case studies from calculus, college algebra, and statistics to discuss
   how students can use AI to work through a problem and then check their
   understanding independently. Participants were asked to develop study
-  strategies with and without AI.
+  strategies with and without AI.\
+  [Slides (PDF)](../files/mthe879-ai-seminar-slides.pdf) ·
+  [Group activity and prompt bank (PDF)](../files/mthe879-ai-seminar-activity.pdf)
 - [*From Research to Practice: Problem-Posing Worksheets in Honors Linear
   Algebra*](../talks.qmd#sparks-problem-posing) · Sparks! Teaching Lightning
   Talks · November 17, 2026. I shared how I redesigned recitation worksheets to
   give students practice testing examples, posing their own questions, and
-  writing proofs.
+  writing proofs.\
+  [Slides (PDF)](../files/sparks-problem-posing-slides.pdf) ·
+  [Course materials](mth317h-fs26.qmd#recitation-materials)
 
 ## Student feedback {#student-feedback}
 

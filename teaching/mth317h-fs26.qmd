@@ -68,10 +68,10 @@ the worksheets follow a redesigned format built around problem posing, described
 | 9 | Oct 26 | *Fall break* | |
 | 10 | Nov 2 | Proof by induction [· redesigned format]{.fmt-tag} | [Notes](../files/courses/mth317h-fs26/week10-lecture.pdf) · [Worksheet](../files/courses/mth317h-fs26/week10-worksheet.pdf) · [Answer key](../files/courses/mth317h-fs26/week10-key.pdf) |
 | 11 | Nov 9 | Systems of linear equations: practice [· redesigned format]{.fmt-tag} | [Notes](../files/courses/mth317h-fs26/week11-Systems-Notes-Week11.pdf) · [Worksheet](../files/courses/mth317h-fs26/week11-worksheet_week11.pdf) · [Answer key](../files/courses/mth317h-fs26/week11-Worksheet-Week11-Systems-key.pdf) |
-| 12 | Nov 16 | Determinants and cofactor expansion: practice | |
+| 12 | Nov 16 | Determinants and cofactor expansion: practice [· redesigned format]{.fmt-tag} | [Notes](../files/courses/mth317h-fs26/week12-determinants-notes.pdf) · [Worksheet](../files/courses/mth317h-fs26/week12-determinants-worksheet.pdf) · [Answer key](../files/courses/mth317h-fs26/week12-determinants-key.pdf) |
 | 13 | Nov 23 | *Exam 2* | |
-| 14 | Nov 30 | Eigenvalues and eigenvectors: practice | |
-| 15 | Dec 7 | Diagonalization: practice | |
+| 14 | Nov 30 | Eigenvalues and eigenvectors: practice [· redesigned format]{.fmt-tag} | [Notes](../files/courses/mth317h-fs26/week14-eigenvalues-notes.pdf) · [Worksheet](../files/courses/mth317h-fs26/week14-eigenvalues-worksheet.pdf) · [Answer key](../files/courses/mth317h-fs26/week14-eigenvalues-key.pdf) *(PDFs labeled Week 13)* |
+| 15 | Dec 7 | Diagonalization: practice [· redesigned format]{.fmt-tag} | [Worksheet](../files/courses/mth317h-fs26/week15-diagonalization-worksheet.pdf) · [Answer key](../files/courses/mth317h-fs26/week15-diagonalization-key.pdf) |
 
 : {.striped .hover}
 
