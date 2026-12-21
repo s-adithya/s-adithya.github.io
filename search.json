@@ -207,7 +207,7 @@
     "href": "index.html#research-interests",
     "title": "Adithya Sathyanarayana (he/him)",
     "section": "Research interests",
-    "text": "Research interests\n\nGalois module structure and Deligne–Lusztig varieties\nComputational aspects of Drinfeld modules\nArithmetic statistics of class groups of number fields"
+    "text": "Research interests\n\nGalois module structure and Deligne–Lusztig varieties\nComputational aspects of Drinfeld modules · SageMath contributions\nArithmetic statistics of class groups of number fields"
   },
   {
     "objectID": "index.html#currently-teaching",
@@ -228,7 +228,7 @@
     "href": "index.html#education",
     "title": "Adithya Sathyanarayana (he/him)",
     "section": "Education",
-    "text": "Education\n\n\n\nPh.D. in Mathematics, Michigan State University · expected June 2027\nAdvisor: Prof. Georgios Pappas\n\n\n\n\n\nB.S.–M.S. Dual Degree in Mathematics, IISER Tirupati, India · 2022\nAdvisor: Prof. D. S. Nagaraj · Master’s thesis: Class field theory\n\n\n\nLast updated December 16, 2026"
+    "text": "Education\n\n\n\nPh.D. in Mathematics, Michigan State University · expected June 2027\nAdvisor: Prof. Georgios Pappas\n\n\n\n\n\nB.S.–M.S. Dual Degree in Mathematics, IISER Tirupati, India · 2022\nAdvisor: Prof. D. S. Nagaraj · Master’s thesis: Class field theory\n\n\n\nLast updated December 21, 2026"
   },
   {
     "objectID": "awards.html",
@@ -502,5 +502,12 @@
     "title": "MTH 317H: Honors Linear Algebra",
     "section": "How recitations work",
     "text": "How recitations work\nMost recitations begin with a 10-minute quiz. The rest of the session is spent working on the week’s worksheet, individually or in small groups.\nThe redesigned worksheets (from Week 7, October 12). Inspired by Professor Jinfa Cai’s talk in my mathematics education class, I redesigned the worksheets around problem posing: students change hypotheses, formulate their own questions, and exchange problems with classmates. Students keep their worksheets, which include definitions and notes they can study from, and hand in only a short exit ticket at the end of each recitation. Since making these changes, I have seen student participation increase, and students have responded positively to the new format.\nA typical redesigned packet includes:\n\na warm-up that surfaces the key idea, such as sorting maps by whether they are injective or surjective;\nproof frameworks: the first and last lines of a proof of “injective”, “surjective”, “not injective”, and so on;\ninvestigations that turn computed examples into conjectures;\nproblem-posing tasks, where students change a hypothesis or write their own question and trade it with a classmate;\n“grade the proof” tasks, where students find and repair common logical errors;\nan exit ticket, the only part handed in, to check understanding at the end of class."
+  },
+  {
+    "objectID": "research.html#software",
+    "href": "research.html#software",
+    "title": "Research",
+    "section": "Software",
+    "text": "Software\nI am working on some algorithms and computational aspects of Drinfeld modules in SageMath.\n\nPull requests\nPR #43406 · Add maximal_rational_separable_torsion method for Drinfeld modules over finite fields Joint with Giovanna de Lauri and Antoine Leudière · Opened December 21, 2026"
   }
 ]
