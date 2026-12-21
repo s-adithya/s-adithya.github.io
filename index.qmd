@@ -48,7 +48,7 @@ bansuri (Indian bamboo flute), badminton, literature, and social justice advocac
 ## Research interests
 
 - Galois module structure and Deligne–Lusztig varieties
-- Computational aspects of Drinfeld modules
+- Computational aspects of Drinfeld modules · [SageMath contributions](research.qmd#software)
 - Arithmetic statistics of class groups of number fields
 
 ## Currently teaching

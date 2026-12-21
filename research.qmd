@@ -132,6 +132,18 @@ and whether it reduced trips.
 :::
 :::
 
+## Software
+
+I am working on some algorithms and computational aspects of Drinfeld modules in
+[SageMath](https://github.com/s-adithya/sage).
+
+::: {.entry}
+### Pull requests
+
+**[PR #43406 · Add maximal_rational_separable_torsion method for Drinfeld modules over finite fields](https://github.com/sagemath/sage/pull/43406){.text-break}**
+[Joint with **Giovanna de Lauri** and **Antoine Leudière** · Opened December 21, 2026]{.entry-meta}
+:::
+
 ## Seminars
 
 - **Co-organizer**, Student Algebra Seminar, Michigan State University (Fall 2024, Spring 2025)
