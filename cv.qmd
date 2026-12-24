@@ -7,7 +7,7 @@ toc: false
 
 ## Education
 
-- **Ph.D. in Mathematics**, Michigan State University · expected June 2027. Advisor: Georgios Pappas.
+- **Ph.D. in Mathematics**, Michigan State University. Advisor: Georgios Pappas.
 - **B.S.–M.S. Dual Degree in Mathematics**, IISER Tirupati · 2022. Advisor: D. S. Nagaraj.
 
 ## Research
